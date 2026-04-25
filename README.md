@@ -1,6 +1,170 @@
-# Getting Started with Create React App
+## Developer Productivity Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
+
+The Developer Productivity Dashboard helps track and understand developer performance using key engineering productivity metrics. It provides a simple view of how developers are progressing across coding tasks, pull requests, deployments, and issue resolution.
+
+The goal of this MVP is to help an Individual Contributor (IC) understand their own productivity, identify bottlenecks, and take better next steps instead of only showing raw numbers.
+
+This project was built as part of an internship assignment focused on solving real-world developer productivity problems using React.js and sample engineering data.
+
+---
+
+## Problem Statement
+
+Engineering managers and developers often struggle to understand productivity using only disconnected tools like GitHub, Jira, and CI/CD systems.
+
+Important questions include:
+
+* How long does work take to complete?
+* Are pull requests moving too slowly?
+* Are deployments happening frequently?
+* Is speed affecting quality?
+* What should the developer improve next?
+
+This dashboard combines those insights into one simple interface.
+
+---
+
+## Key Metrics Used
+
+### 1. Cycle Time
+
+Average time from issue moved to "In Progress" until marked as "Done".
+
+### 2. Lead Time
+
+Time taken from pull request opened until deployment completion.
+
+### 3. PR Throughput
+
+Total number of merged pull requests in the selected month.
+
+### 4. Deployment Frequency
+
+Count of successful production deployments.
+
+### 5. Bug Rate
+
+Escaped production bugs divided by completed issues.
+
+### 6. Reasoning Layer
+
+Instead of only charts, the dashboard provides explanation and next-step suggestions for better decisions.
+
+---
+
+## Features
+
+* Developer-wise filtering
+* Month-wise filtering
+* Key engineering metrics dashboard
+* GitHub and Jira integration placeholders
+* Reasoning-based interpretation layer
+* Next-step recommendation system
+* Clean and simple management-friendly UI
+* Fully responsive frontend MVP
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* React.js
+* JavaScript
+* CSS
+
+### Deployment
+
+* Vercel
+
+### Version Control
+
+* Git
+* GitHub
+
+### Data Source
+
+* Internship assignment sample dataset (provided Excel sheets)
+
+---
+
+## Project Structure
+
+src/
+components/
+pages/
+hooks/
+services/
+utils/
+App.js
+data.json
+
+---
+
+## Live Demo
+
+Vercel Deployment Link:
+
+https://developer-productivity-dashboard-eta.vercel.app/
+
+---
+
+## GitHub Repository
+
+GitHub Repo Link:
+
+https://github.com/MADASIKURUVADAMODAR/developer-productivity-dashboard
+
+---
+
+## How It Works
+
+1. User selects a developer
+2. User selects a month
+3. Dashboard loads productivity metrics
+4. Metrics are interpreted using reasoning logic
+5. Dashboard shows healthy/risky signals
+6. Next-step recommendations are displayed
+
+This helps move from raw data -> actionable decision making.
+
+---
+
+## Future Improvements
+
+* Real GitHub API integration
+* Real Jira API integration
+* Manager dashboard view
+* Team-level comparison
+* Historical trend charts
+* Export reports
+* Performance benchmarking
+* Notification system for risky metrics
+
+---
+
+## AI Usage Note
+
+AI tools were used for:
+
+* Understanding the domain and SDLC metrics
+* React architecture guidance
+* Debugging implementation issues
+* Improving project structure and documentation
+
+Final decisions, MVP scope, implementation understanding, and project explanation were done manually.
+
+---
+
+## Author
+
+Madasi Kuruva Damodar
+
+B.Tech - Computer Science Engineering
+
+Developer | Web Development | Cybersecurity Enthusiast
 
 ## Available Scripts
 
