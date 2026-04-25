@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Sidebar from '../components/Sidebar';
 import MetricsContainer from '../components/MetricsContainer';
+import MetricsCharts from '../components/MetricsCharts';
 import StatsCard from '../components/StatsCard';
 import DashboardCard from '../components/DashboardCard';
 import { useDeveloperInsights } from '../hooks/useDeveloperInsights';
@@ -20,6 +21,8 @@ function Dashboard() {
     setSelectedDeveloper,
     setSelectedMonth,
     selectedMetrics,
+    selectedTeam,
+    bugTrend,
   } = useDeveloperInsights();
 
   const advice = generateAdvice(selectedMetrics);
@@ -44,7 +47,7 @@ function Dashboard() {
 
         <MetricsContainer
           title="Developer Overview"
-          description={`Showing metrics for ${selectedMetrics.developerName} in ${selectedMetrics.month}. Click a developer name to filter the dashboard.`}
+          description={`Showing metrics for ${selectedMetrics.developerName} in ${selectedMetrics.month}. Team view: ${selectedTeam}. Click a developer name to filter the dashboard.`}
         >
           <div className="dashboard-content">
             <div className="stats-grid">
@@ -76,6 +79,13 @@ function Dashboard() {
                 subtitle="Use sidebar button to connect Jira account"
               />
             </div>
+
+            <MetricsCharts
+              metrics={selectedMetrics}
+              teamAverageLeadTime={selectedMetrics.team_avg_lead_time_days}
+              bugTrend={bugTrend}
+              teamName={selectedTeam}
+            />
 
             <div className="next-steps-box">
               <h3>Next Steps</h3>

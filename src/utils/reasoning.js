@@ -3,6 +3,10 @@ export function generateAdvice(metrics) {
     return 'No data selected yet.';
   }
 
+  if (metrics.avg_lead_time_days > metrics.team_avg_lead_time_days) {
+    return 'You are taking longer than the team average to ship. Check if your PR review rounds are higher than 2.';
+  }
+
   if (metrics.bug_rate_pct > 0.4) {
     return '🚨 Quality Alert: High bug rate detected. Focus on writing more unit tests this week.';
   }
